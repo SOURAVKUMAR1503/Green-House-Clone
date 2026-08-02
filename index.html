@@ -90,36 +90,164 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
             </div>
         </div>
     </div>
+<!-- Best Sellers Section -->
+<section class="py-16 bg-green-50">
+    <div class="max-w-7xl mx-auto px-6">
 
-    <section class="p-4 text-center">
-        <h1 class="font-black mt-5 text-3xl">Best Sellers</h1>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mt-5">
-            <div>
-                <img src="./images/flower8_pot.jpg" class="inline hover:shadow-xl transform hover:-translate-y-1"
-                    alt="image">
-                <h1>Lily Plant</h1>
-                <p>$30</p>
-            </div>
-            <div>
-                <img src="./images/flower1_pot.jpg" class="inline hover:shadow-xl transform hover:-translate-y-1"
-                    alt="image">
-                <h1>Tulip Plant</h1>
-                <p>$20</p>
-            </div>
-            <div>
-                <img src="./images/flower2_pot.jpg" class="inline hover:shadow-xl transform hover:-translate-y-1"
-                    alt="image">
-                <h1>Rose Plant</h1>
-                <p>$15</p>
-            </div>
-            <div>
-                <img src="./images/flower3_pot.jpg" class="inline hover:shadow-xl transform hover:-translate-y-1"
-                    alt="image">
-                <h1>Marigold plant</h1>
-                <p>$20</p>
-            </div>
+        <!-- Heading -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-extrabold text-green-800">🌿 Best Sellers</h1>
+            <p class="text-gray-600 mt-3">
+                Discover our most loved indoor and outdoor plants.
+            </p>
         </div>
-    </section>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Card 1 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 hover:-translate-y-3">
+
+                <div class="relative overflow-hidden">
+                    <img src="./images/flower8_pot.jpg"
+                        class="w-full h-72 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Lily Plant">
+
+                    <span class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                        Best Seller
+                    </span>
+                </div>
+
+                <div class="p-5 text-center">
+                    <h2 class="text-xl font-bold text-gray-800">Lily Plant</h2>
+
+                    <div class="text-yellow-400 text-lg mt-2">
+                        ★★★★★
+                    </div>
+
+                    <p class="text-gray-500 mt-2">
+                        Beautiful flowering indoor plant.
+                    </p>
+
+                    <div class="flex justify-center items-center gap-3 mt-4">
+                        <span class="text-2xl font-bold text-green-700">$30</span>
+                    </div>
+
+                    <button class="mt-5 w-full bg-green-700 text-white py-2 rounded-lg hover:bg-green-800 transition">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 hover:-translate-y-3">
+
+                <div class="relative overflow-hidden">
+                    <img src="./images/flower1_pot.jpg"
+                        class="w-full h-72 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Tulip Plant">
+
+                    <span class="absolute top-4 left-4 bg-pink-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                        New
+                    </span>
+                </div>
+
+                <div class="p-5 text-center">
+                    <h2 class="text-xl font-bold text-gray-800">Tulip Plant</h2>
+
+                    <div class="text-yellow-400 text-lg mt-2">
+                        ★★★★☆
+                    </div>
+
+                    <p class="text-gray-500 mt-2">
+                        Natural flowers are attractive.
+                    </p>
+
+                    <div class="flex justify-center items-center gap-3 mt-4">
+                        <span class="text-2xl font-bold text-green-700">$20</span>
+                    </div>
+
+                    <button class="mt-5 w-full bg-green-700 text-white py-2 rounded-lg hover:bg-green-800 transition">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 hover:-translate-y-3">
+
+                <div class="relative overflow-hidden">
+                    <img src="./images/flower2_pot.jpg"
+                        class="w-full h-72 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Rose Plant">
+
+                    <span class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                        Popular
+                    </span>
+                </div>
+
+                <div class="p-5 text-center">
+                    <h2 class="text-xl font-bold text-gray-800">Rose Plant</h2>
+
+                    <div class="text-yellow-400 text-lg mt-2">
+                        ★★★★★
+                    </div>
+
+                    <p class="text-gray-500 mt-2">
+                        Fragrant roses for every garden.
+                    </p>
+
+                    <div class="flex justify-center items-center gap-3 mt-4">
+                        <span class="text-2xl font-bold text-green-700">$15</span>
+                    </div>
+
+                    <button class="mt-5 w-full bg-green-700 text-white py-2 rounded-lg hover:bg-green-800 transition">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition duration-300 hover:-translate-y-3">
+
+                <div class="relative overflow-hidden">
+                    <img src="./images/flower3_pot.jpg"
+                        class="w-full h-72 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Marigold Plant">
+
+                    <span class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                        Sale
+                    </span>
+                </div>
+
+                <div class="p-5 text-center">
+                    <h2 class="text-xl font-bold text-gray-800">Marigold Plant</h2>
+
+                    <div class="text-yellow-400 text-lg mt-2">
+                        ★★★★☆
+                    </div>
+
+                    <p class="text-gray-500 mt-2">
+                        Bright flowers for your garden.
+                    </p>
+
+                    <div class="flex justify-center items-center gap-3 mt-4">
+                        <span class="text-2xl font-bold text-green-700">$20</span>
+                    </div>
+
+                    <button class="mt-5 w-full bg-green-700 text-white py-2 rounded-lg hover:bg-green-800 transition">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
 
     <section>
         <h1 class="mt-5 p-5 text-center text-3xl font-bold">Customer Reviews</h1>
